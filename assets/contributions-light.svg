@@ -12,7 +12,7 @@
   </style>
   <rect x="0.5" y="0.5" width="803" height="285" rx="10" fill="#f6f8fa" stroke="#d1d9e0"/>
   <text x="20" y="32" class="h">Beiträge</text>
-  <text x="20" y="51" class="sub">gesamt seit 2015 · öffentliche und private Repositories · Stand 01.12.2026</text>
+  <text x="20" y="51" class="sub">gesamt seit 2015 · öffentliche und private Repositories · Stand 02.12.2026</text>
 
   <text x="20" y="92" class="val">2.397</text>
   <text x="20" y="111" class="lab">Beiträge</text>
@@ -40,7 +40,6 @@
   <text x="20" y="186.75" class="axis">Mi</text>
   <text x="20" y="214.25" class="axis">Fr</text>
   <g>
-    <rect x="48" y="163.75" width="10.75" height="10.75" rx="2" fill="#e6eaef"><title>02.12.2025: 0 Beiträge</title></rect>
     <rect x="48" y="177.5" width="10.75" height="10.75" rx="2" fill="#9171ee"><title>03.12.2025: 4 Beiträge</title></rect>
     <rect x="48" y="191.25" width="10.75" height="10.75" rx="2" fill="#6d43d9"><title>04.12.2025: 10 Beiträge</title></rect>
     <rect x="48" y="205" width="10.75" height="10.75" rx="2" fill="#b9a2f5"><title>05.12.2025: 1 Beitrag</title></rect>
@@ -405,6 +404,7 @@
     <rect x="749.25" y="232.5" width="10.75" height="10.75" rx="2" fill="#6d43d9"><title>29.11.2026: 9 Beiträge</title></rect>
     <rect x="763" y="150" width="10.75" height="10.75" rx="2" fill="#9171ee"><title>30.11.2026: 4 Beiträge</title></rect>
     <rect x="763" y="163.75" width="10.75" height="10.75" rx="2" fill="#9171ee"><title>01.12.2026: 3 Beiträge</title></rect>
+    <rect x="763" y="177.5" width="10.75" height="10.75" rx="2" fill="#e6eaef"><title>02.12.2026: 0 Beiträge</title></rect>
   </g>
   <rect x="692" y="255.25" width="10" height="10" rx="2" fill="#e6eaef"/>
   <rect x="705" y="255.25" width="10" height="10" rx="2" fill="#b9a2f5"/>
