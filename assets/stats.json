@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "projects": 20,
   "projectsPublic": 10,
   "projectsPrivate": 10,
@@ -51,7 +51,7 @@
     "total": 2399,
     "activeDays": 397,
     "longestStreak": 21,
-    "currentStreak": 14,
+    "currentStreak": 0,
     "since": 2015
   }
 }
