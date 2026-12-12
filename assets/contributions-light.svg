@@ -12,7 +12,7 @@
   </style>
   <rect x="0.5" y="0.5" width="803" height="285" rx="10" fill="#f6f8fa" stroke="#d1d9e0"/>
   <text x="20" y="32" class="h">Beiträge</text>
-  <text x="20" y="51" class="sub">gesamt seit 2015 · öffentliche und private Repositories · Stand 11.12.2026</text>
+  <text x="20" y="51" class="sub">gesamt seit 2015 · öffentliche und private Repositories · Stand 12.12.2026</text>
 
   <text x="20" y="92" class="val">2.492</text>
   <text x="20" y="111" class="lab">Beiträge</text>
@@ -40,7 +40,6 @@
   <text x="20" y="186.75" class="axis">Mi</text>
   <text x="20" y="214.25" class="axis">Fr</text>
   <g>
-    <rect x="48" y="205" width="10.75" height="10.75" rx="2" fill="#b9a2f5"><title>12.12.2025: 1 Beitrag</title></rect>
     <rect x="48" y="218.75" width="10.75" height="10.75" rx="2" fill="#b9a2f5"><title>13.12.2025: 1 Beitrag</title></rect>
     <rect x="48" y="232.5" width="10.75" height="10.75" rx="2" fill="#b9a2f5"><title>14.12.2025: 1 Beitrag</title></rect>
     <rect x="61.75" y="150" width="10.75" height="10.75" rx="2" fill="#e6eaef"><title>15.12.2025: 0 Beiträge</title></rect>
@@ -116,7 +115,7 @@
     <rect x="199.25" y="150" width="10.75" height="10.75" rx="2" fill="#e6eaef"><title>23.02.2026: 0 Beiträge</title></rect>
     <rect x="199.25" y="163.75" width="10.75" height="10.75" rx="2" fill="#e6eaef"><title>24.02.2026: 0 Beiträge</title></rect>
     <rect x="199.25" y="177.5" width="10.75" height="10.75" rx="2" fill="#e6eaef"><title>25.02.2026: 0 Beiträge</title></rect>
-    <rect x="199.25" y="191.25" width="10.75" height="10.75" rx="2" fill="#4c22a8"><title>26.02.2026: 11 Beiträge</title></rect>
+    <rect x="199.25" y="191.25" width="10.75" height="10.75" rx="2" fill="#6d43d9"><title>26.02.2026: 11 Beiträge</title></rect>
     <rect x="199.25" y="205" width="10.75" height="10.75" rx="2" fill="#e6eaef"><title>27.02.2026: 0 Beiträge</title></rect>
     <rect x="199.25" y="218.75" width="10.75" height="10.75" rx="2" fill="#4c22a8"><title>28.02.2026: 19 Beiträge</title></rect>
     <rect x="199.25" y="232.5" width="10.75" height="10.75" rx="2" fill="#4c22a8"><title>01.03.2026: 27 Beiträge</title></rect>
@@ -157,7 +156,7 @@
     <rect x="268" y="232.5" width="10.75" height="10.75" rx="2" fill="#e6eaef"><title>05.04.2026: 0 Beiträge</title></rect>
     <rect x="281.75" y="150" width="10.75" height="10.75" rx="2" fill="#6d43d9"><title>06.04.2026: 6 Beiträge</title></rect>
     <rect x="281.75" y="163.75" width="10.75" height="10.75" rx="2" fill="#b9a2f5"><title>07.04.2026: 2 Beiträge</title></rect>
-    <rect x="281.75" y="177.5" width="10.75" height="10.75" rx="2" fill="#4c22a8"><title>08.04.2026: 11 Beiträge</title></rect>
+    <rect x="281.75" y="177.5" width="10.75" height="10.75" rx="2" fill="#6d43d9"><title>08.04.2026: 11 Beiträge</title></rect>
     <rect x="281.75" y="191.25" width="10.75" height="10.75" rx="2" fill="#b9a2f5"><title>09.04.2026: 1 Beitrag</title></rect>
     <rect x="281.75" y="205" width="10.75" height="10.75" rx="2" fill="#e6eaef"><title>10.04.2026: 0 Beiträge</title></rect>
     <rect x="281.75" y="218.75" width="10.75" height="10.75" rx="2" fill="#9171ee"><title>11.04.2026: 4 Beiträge</title></rect>
@@ -198,13 +197,13 @@
     <rect x="350.5" y="218.75" width="10.75" height="10.75" rx="2" fill="#4c22a8"><title>16.05.2026: 19 Beiträge</title></rect>
     <rect x="350.5" y="232.5" width="10.75" height="10.75" rx="2" fill="#4c22a8"><title>17.05.2026: 13 Beiträge</title></rect>
     <rect x="364.25" y="150" width="10.75" height="10.75" rx="2" fill="#4c22a8"><title>18.05.2026: 14 Beiträge</title></rect>
-    <rect x="364.25" y="163.75" width="10.75" height="10.75" rx="2" fill="#4c22a8"><title>19.05.2026: 11 Beiträge</title></rect>
+    <rect x="364.25" y="163.75" width="10.75" height="10.75" rx="2" fill="#6d43d9"><title>19.05.2026: 11 Beiträge</title></rect>
     <rect x="364.25" y="177.5" width="10.75" height="10.75" rx="2" fill="#4c22a8"><title>20.05.2026: 21 Beiträge</title></rect>
     <rect x="364.25" y="191.25" width="10.75" height="10.75" rx="2" fill="#9171ee"><title>21.05.2026: 4 Beiträge</title></rect>
-    <rect x="364.25" y="205" width="10.75" height="10.75" rx="2" fill="#4c22a8"><title>22.05.2026: 11 Beiträge</title></rect>
+    <rect x="364.25" y="205" width="10.75" height="10.75" rx="2" fill="#6d43d9"><title>22.05.2026: 11 Beiträge</title></rect>
     <rect x="364.25" y="218.75" width="10.75" height="10.75" rx="2" fill="#6d43d9"><title>23.05.2026: 10 Beiträge</title></rect>
     <rect x="364.25" y="232.5" width="10.75" height="10.75" rx="2" fill="#4c22a8"><title>24.05.2026: 18 Beiträge</title></rect>
-    <rect x="378" y="150" width="10.75" height="10.75" rx="2" fill="#4c22a8"><title>25.05.2026: 11 Beiträge</title></rect>
+    <rect x="378" y="150" width="10.75" height="10.75" rx="2" fill="#6d43d9"><title>25.05.2026: 11 Beiträge</title></rect>
     <rect x="378" y="163.75" width="10.75" height="10.75" rx="2" fill="#6d43d9"><title>26.05.2026: 8 Beiträge</title></rect>
     <rect x="378" y="177.5" width="10.75" height="10.75" rx="2" fill="#6d43d9"><title>27.05.2026: 7 Beiträge</title></rect>
     <rect x="378" y="191.25" width="10.75" height="10.75" rx="2" fill="#6d43d9"><title>28.05.2026: 8 Beiträge</title></rect>
@@ -227,13 +226,13 @@
     <rect x="405.5" y="232.5" width="10.75" height="10.75" rx="2" fill="#4c22a8"><title>14.06.2026: 24 Beiträge</title></rect>
     <rect x="419.25" y="150" width="10.75" height="10.75" rx="2" fill="#b9a2f5"><title>15.06.2026: 2 Beiträge</title></rect>
     <rect x="419.25" y="163.75" width="10.75" height="10.75" rx="2" fill="#6d43d9"><title>16.06.2026: 6 Beiträge</title></rect>
-    <rect x="419.25" y="177.5" width="10.75" height="10.75" rx="2" fill="#4c22a8"><title>17.06.2026: 11 Beiträge</title></rect>
+    <rect x="419.25" y="177.5" width="10.75" height="10.75" rx="2" fill="#6d43d9"><title>17.06.2026: 11 Beiträge</title></rect>
     <rect x="419.25" y="191.25" width="10.75" height="10.75" rx="2" fill="#b9a2f5"><title>18.06.2026: 1 Beitrag</title></rect>
     <rect x="419.25" y="205" width="10.75" height="10.75" rx="2" fill="#9171ee"><title>19.06.2026: 5 Beiträge</title></rect>
     <rect x="419.25" y="218.75" width="10.75" height="10.75" rx="2" fill="#4c22a8"><title>20.06.2026: 12 Beiträge</title></rect>
     <rect x="419.25" y="232.5" width="10.75" height="10.75" rx="2" fill="#9171ee"><title>21.06.2026: 5 Beiträge</title></rect>
     <rect x="433" y="150" width="10.75" height="10.75" rx="2" fill="#9171ee"><title>22.06.2026: 4 Beiträge</title></rect>
-    <rect x="433" y="163.75" width="10.75" height="10.75" rx="2" fill="#4c22a8"><title>23.06.2026: 11 Beiträge</title></rect>
+    <rect x="433" y="163.75" width="10.75" height="10.75" rx="2" fill="#6d43d9"><title>23.06.2026: 11 Beiträge</title></rect>
     <rect x="433" y="177.5" width="10.75" height="10.75" rx="2" fill="#6d43d9"><title>24.06.2026: 8 Beiträge</title></rect>
     <rect x="433" y="191.25" width="10.75" height="10.75" rx="2" fill="#e6eaef"><title>25.06.2026: 0 Beiträge</title></rect>
     <rect x="433" y="205" width="10.75" height="10.75" rx="2" fill="#e6eaef"><title>26.06.2026: 0 Beiträge</title></rect>
@@ -386,10 +385,10 @@
     <rect x="721.75" y="205" width="10.75" height="10.75" rx="2" fill="#6d43d9"><title>20.11.2026: 6 Beiträge</title></rect>
     <rect x="721.75" y="218.75" width="10.75" height="10.75" rx="2" fill="#4c22a8"><title>21.11.2026: 71 Beiträge</title></rect>
     <rect x="721.75" y="232.5" width="10.75" height="10.75" rx="2" fill="#4c22a8"><title>22.11.2026: 61 Beiträge</title></rect>
-    <rect x="735.5" y="150" width="10.75" height="10.75" rx="2" fill="#4c22a8"><title>23.11.2026: 11 Beiträge</title></rect>
+    <rect x="735.5" y="150" width="10.75" height="10.75" rx="2" fill="#6d43d9"><title>23.11.2026: 11 Beiträge</title></rect>
     <rect x="735.5" y="163.75" width="10.75" height="10.75" rx="2" fill="#6d43d9"><title>24.11.2026: 10 Beiträge</title></rect>
     <rect x="735.5" y="177.5" width="10.75" height="10.75" rx="2" fill="#b9a2f5"><title>25.11.2026: 2 Beiträge</title></rect>
-    <rect x="735.5" y="191.25" width="10.75" height="10.75" rx="2" fill="#4c22a8"><title>26.11.2026: 11 Beiträge</title></rect>
+    <rect x="735.5" y="191.25" width="10.75" height="10.75" rx="2" fill="#6d43d9"><title>26.11.2026: 11 Beiträge</title></rect>
     <rect x="735.5" y="205" width="10.75" height="10.75" rx="2" fill="#b9a2f5"><title>27.11.2026: 2 Beiträge</title></rect>
     <rect x="735.5" y="218.75" width="10.75" height="10.75" rx="2" fill="#6d43d9"><title>28.11.2026: 9 Beiträge</title></rect>
     <rect x="735.5" y="232.5" width="10.75" height="10.75" rx="2" fill="#6d43d9"><title>29.11.2026: 9 Beiträge</title></rect>
@@ -405,6 +404,7 @@
     <rect x="763" y="177.5" width="10.75" height="10.75" rx="2" fill="#4c22a8"><title>09.12.2026: 17 Beiträge</title></rect>
     <rect x="763" y="191.25" width="10.75" height="10.75" rx="2" fill="#e6eaef"><title>10.12.2026: 0 Beiträge</title></rect>
     <rect x="763" y="205" width="10.75" height="10.75" rx="2" fill="#e6eaef"><title>11.12.2026: 0 Beiträge</title></rect>
+    <rect x="763" y="218.75" width="10.75" height="10.75" rx="2" fill="#e6eaef"><title>12.12.2026: 0 Beiträge</title></rect>
   </g>
   <rect x="692" y="255.25" width="10" height="10" rx="2" fill="#e6eaef"/>
   <rect x="705" y="255.25" width="10" height="10" rx="2" fill="#b9a2f5"/>
