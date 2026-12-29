@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "projects": 20,
   "projectsPublic": 9,
   "projectsPrivate": 11,
-  "commits": 2778,
+  "commits": 2854,
   "commitsByYear": {
     "2019": 34,
     "2020": 1,
@@ -12,46 +12,46 @@
     "2023": 108,
     "2024": 169,
     "2025": 196,
-    "2026": 2263
+    "2026": 2339
   },
   "memberSince": 2015,
   "languages": [
     {
       "name": "PHP",
       "slot": 2,
-      "share": 34.2
+      "share": 34.7
     },
     {
       "name": "C++",
       "slot": 1,
-      "share": 33.8
+      "share": 33.5
     },
     {
       "name": "Java",
       "slot": 0,
-      "share": 20.9
+      "share": 20.6
     },
     {
       "name": "PowerShell",
       "slot": 6,
-      "share": 3.0
+      "share": 2.9
     },
     {
-      "name": "Python",
-      "slot": 5,
+      "name": "JavaScript",
+      "slot": 4,
       "share": 1.5
     },
     {
       "name": "Sonstige",
       "slot": null,
-      "share": 6.6
+      "share": 6.8
     }
   ],
   "contributions": {
-    "total": 2824,
-    "activeDays": 417,
+    "total": 2900,
+    "activeDays": 418,
     "longestStreak": 21,
-    "currentStreak": 2,
+    "currentStreak": 3,
     "since": 2015
   }
 }
