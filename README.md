@@ -18,16 +18,16 @@
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" width="400" alt="GitHub in Zahlen, Stand 31.12.2026: 2.925 Commits, davon 2.410 im Jahr 2026; 20 Projekte, davon 11 privat; auf GitHub seit 2015.">
+  <img src="assets/stats-light.svg" width="400" alt="GitHub in Zahlen, Stand 01.01.2027: 2.955 Commits, davon 5 im Jahr 2027; 20 Projekte, davon 11 privat; auf GitHub seit 2015.">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-  <img src="assets/languages-light.svg" width="400" alt="Sprachen nach Codeumfang: PHP 34,1 %, C++ 33,0 %, Java 21,5 %, PowerShell 2,8 %, JavaScript 2,0 %, Sonstige 6,6 %.">
+  <img src="assets/languages-light.svg" width="400" alt="Sprachen nach Codeumfang: PHP 34,3 %, C++ 32,9 %, Java 21,4 %, PowerShell 2,8 %, JavaScript 2,0 %, Sonstige 6,6 %.">
 </picture>
 <br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
-  <img src="assets/contributions-light.svg" width="804" alt="Beiträge seit 2015, Stand 31.12.2026: 2.996 an 420 aktiven Tagen; längste Serie 21 Tage, aktuelle Serie 5 Tage. Das Raster zeigt die letzten 12 Monate.">
+  <img src="assets/contributions-light.svg" width="804" alt="Beiträge seit 2015, Stand 01.01.2027: 3.031 an 421 aktiven Tagen; längste Serie 21 Tage, aktuelle Serie 6 Tage. Das Raster zeigt die letzten 12 Monate.">
 </picture>
 </div>
 <!-- stats:end -->
